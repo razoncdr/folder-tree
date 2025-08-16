@@ -1,0 +1,18 @@
+.folder-row {
+  display: flex;
+  /* justify-content: space-between; */
+  align-items: center;
+  padding: 2px 6px;
+}
+
+.folder-row:focus {
+  outline: 2px solid #339af0;
+}
+
+/* .actions {
+  visibility: hidden;
+}
+
+.folder-row:hover .actions {
+  visibility: visible;
+} */
